@@ -1,0 +1,53 @@
+.sidebar h2 {
+  padding-left: 15px;
+}
+.sidebar .sub-header {
+  padding-left: 35px;
+}
+.sidebar .select-item {
+  display: flex;
+  align-items: center;
+  margin: 0 15px;
+  background: gainsboro;
+  height: 30px;
+  border-radius: 6px;
+}
+.sidebar .select-item .item-icon {
+  margin: 0 12px;
+  width: 20px;
+  height: 20px;
+}
+.sidebar .select-item p {
+  margin: 0px;
+}
+
+body {
+  background-color: #f6f5f4;
+}
+
+.app {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+}
+
+.sidebar {
+  flex: 2;
+  border-right: 1.5px solid #c0c0c0;
+}
+
+.main {
+  flex: 8;
+}
+
+.header {
+  height: 100px;
+  background-color: gray;
+}/*# sourceMappingURL=style.css.map */
